@@ -1,0 +1,10 @@
+{
+  "name": "Enterprise Knowledge Assistant",
+  "description": "Enterprise AI Knowledge Assistant with document library, semantic RAG search, analytics board, and chat citations.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
